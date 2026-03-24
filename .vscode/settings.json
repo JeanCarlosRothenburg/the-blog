@@ -1,0 +1,8 @@
+{
+    "explorer.compactFolders": false,
+    "editor.folding": true,
+    "editor.foldingStrategy": "auto",
+    "editor.showFoldingControls": "always",
+    "editor.foldingImportsByDefault": true,
+    "editor.foldingHighlight": true
+}
